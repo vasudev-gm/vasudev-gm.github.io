@@ -17,7 +17,7 @@ The latest No Man\'s Sky update adds AMD FSR 4 upscaling to the game. Version 7.
 
 The game previously could not use FSR 4 through Vulkan, as the upscaler had been limited to DirectX 12. Developer Martin Griffiths says the SDK update enables the feature on Vulkan, with the potential for higher-quality upscaling and fewer artifacts while retaining performance benefits.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT 6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

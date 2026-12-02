@@ -17,7 +17,7 @@ Images reportedly show Intel\'s upcoming Core Ultra Razor Lake-AX processor with
 
 The approach could give OEMs flexibility amid memory-supply volatility. A report cited by TechPowerUp says configurations may range from 32 GB to 128 GB; Intel has not confirmed the leaked processor details. Razor Lake-AX is positioned for high-end mobile systems focused on local AI workloads.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT 6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

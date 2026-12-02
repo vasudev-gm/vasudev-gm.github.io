@@ -17,7 +17,7 @@ Windows Server 2028 will no longer include the WoW64 compatibility subsystem in 
 
 Microsoft presented the change as part of a broader secure-by-default effort, reducing support for legacy components and limiting exposure to 32-bit malware. Windows 11 is unaffected, and Microsoft has not announced plans to remove 32-bit app support from its client operating system.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT 6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

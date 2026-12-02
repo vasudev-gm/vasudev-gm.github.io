@@ -17,7 +17,7 @@ Mozilla has released Firefox 161.0 with per-site controls for its built-in VPN a
 
 The available themes include solid-color options, an OLED theme, and the Proton theme from earlier Firefox releases. Other changes include fixes for restored sessions with missing tabs and full-screen windows obscured by the Windows taskbar, plus improvements to bookmark loading on macOS and imported Chrome history suggestions.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT 6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

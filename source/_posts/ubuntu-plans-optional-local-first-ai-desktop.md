@@ -17,7 +17,7 @@ Ubuntu has outlined an AI desktop integration centered on Warty, a launcher-styl
 
 Ubuntu says its priorities are local inference, privacy, and security through isolation and sandboxing; the default installation will not include large AI models. The team expects to demonstrate more of the integration and provide an installable version of Warty in January 2027.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT 6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 
