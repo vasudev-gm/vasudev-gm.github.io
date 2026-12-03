@@ -17,7 +17,7 @@ AMD CTO Mark Papermaster expects client PC shipments to decline next year as mem
 
 Papermaster said AMD\'s client revenue grew 7% year over year, while the company expects a sequential and unit decline next year. AMD\'s server business doubled revenue year over year last quarter, and the company projects another doubling in 2027.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -17,7 +17,7 @@ Unverified reports claim an unnamed frontier AI lab has made a major breakthroug
 
 The security statements cited in the coverage urge organizations to prepare for post-quantum cryptography, but do not confirm that current public-key systems have been compromised. The alleged breakthrough should therefore be treated as a rumor, not evidence that banking or other encrypted services are currently vulnerable.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 
