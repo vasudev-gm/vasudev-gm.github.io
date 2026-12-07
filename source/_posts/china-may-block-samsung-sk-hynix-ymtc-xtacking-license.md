@@ -18,7 +18,7 @@ China is reportedly preparing export controls that could require Samsung and SK 
 
 Xtacking 4 separates memory cell wafers from peripheral logic and joins them with hybrid bonding, while more than 4,000 YMTC patents could give the South Korean manufacturers a faster route to adoption than developing equivalent processes themselves. The outcome now depends on whether China\'s Ministry of Commerce approves potential licenses.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot MAI-Code-2-Flash in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

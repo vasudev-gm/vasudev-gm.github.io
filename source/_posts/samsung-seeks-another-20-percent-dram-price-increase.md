@@ -18,7 +18,7 @@ Samsung has reportedly implemented another 20 percent DRAM price increase for th
 
 The new increase follows sustained pressure from tight memory supply and strong demand for AI infrastructure. If the reported pricing holds, the higher rates may push further cost increases through enterprise hardware, consumer devices, and graphics systems, although final negotiated prices can vary by customer and contract.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot MAI-Code-2-Flash in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -17,7 +17,7 @@ Solidigm has reportedly cancelled plans to invest up to US$45 billion in a NAND 
 
 Solidigm is considering locations outside the U.S. for future NAND production, while parent company SK hynix has said it is evaluating other ways to expand manufacturing capacity. New York officials were reportedly informed last week and are said to be disappointed; neither Solidigm nor SK hynix has publicly shared a replacement location or timeline.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot MAI-Code-2-Flash in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 
