@@ -24,4 +24,3 @@ AMD also said Forrest Norrod plans to retire in September 2027, with McNamara as
 - [TPU][def]
 
 [def]: https://www.techpowerup.com/355626/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth
-

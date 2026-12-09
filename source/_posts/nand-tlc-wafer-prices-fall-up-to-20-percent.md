@@ -24,4 +24,3 @@ The drop follows a period of elevated memory costs and may reflect a change in s
 - [TPU][def]
 
 [def]: https://www.techpowerup.com/355630/nand-flash-pricing-starts-to-collapse-down-by-up-to-20-for-512-gb-tlc-wafers
-

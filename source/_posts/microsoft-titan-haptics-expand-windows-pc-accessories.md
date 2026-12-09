@@ -24,4 +24,3 @@ Windows haptics can provide tactile cues for actions such as aligning objects in
 - [TPU][def]
 
 [def]: https://www.techpowerup.com/355645/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories
-

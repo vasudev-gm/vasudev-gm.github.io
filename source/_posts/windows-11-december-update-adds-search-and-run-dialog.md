@@ -24,4 +24,3 @@ File Explorer searches from This PC now use the indexer, while Windows Hello can
 - [TPU][def]
 
 [def]: https://www.techpowerup.com/355610/windows-11-december-update-brings-the-new-search-and-run-dialog-to-more-pcs
-

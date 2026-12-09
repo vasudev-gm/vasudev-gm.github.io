@@ -24,4 +24,3 @@ Microsoft said its November testing of about 20,000 PCs found that retaining mor
 - [TPU][def]
 
 [def]: https://www.techpowerup.com/355624/microsoft-admits-windows-11-hardware-demands-are-costing-consumers-more
-

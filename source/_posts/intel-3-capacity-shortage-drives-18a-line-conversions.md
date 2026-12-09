@@ -24,4 +24,3 @@ Intel 3 is used for compute tiles in Xeon 6 server processors and also underpins
 - [TPU][def]
 
 [def]: https://www.techpowerup.com/355637/intel-3-node-remains-a-bottleneck-as-company-continues-converting-18a-capacity
-
