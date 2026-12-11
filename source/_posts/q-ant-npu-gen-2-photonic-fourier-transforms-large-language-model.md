@@ -19,7 +19,7 @@ The Fouriers-based approach is attractive because the transform can be performed
 
 Real-world impact will depend on integration, software support, and whether the system can deliver the claimed gains outside a controlled demonstration. Photonic AI is still an emerging field, and practical benefits must be proven across full model pipelines rather than isolated mathematical kernels.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

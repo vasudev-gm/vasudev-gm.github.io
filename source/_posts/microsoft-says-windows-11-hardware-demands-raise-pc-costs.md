@@ -17,7 +17,7 @@ Microsoft has acknowledged that Windows 11\'s growing hardware demands can force
 
 Microsoft said its November testing of about 20,000 PCs found that retaining more active application data in RAM can improve responsiveness. On 8 GB systems, Windows can keep up to 2 GB more active data in memory, while updates to Edge and Microsoft 365 apps can also reduce committed memory use.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot SDK GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

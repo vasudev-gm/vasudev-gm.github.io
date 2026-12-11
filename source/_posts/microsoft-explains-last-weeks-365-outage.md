@@ -19,7 +19,7 @@ The outage affected multiple Microsoft 365 apps and delayed access for users dep
 
 The larger takeaway is that enterprise productivity platforms are increasingly exposed to a chain-reaction problem: one service misconfiguration can cascade into email, collaboration, and productivity tools in a very short time. That makes network and configuration hygiene a central part of uptime planning, even for software vendors with mature operations.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

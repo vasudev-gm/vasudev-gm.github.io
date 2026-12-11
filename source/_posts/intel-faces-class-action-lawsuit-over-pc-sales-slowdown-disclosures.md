@@ -19,7 +19,7 @@ The legal complaint fits a broader pattern in semiconductor markets, where compa
 
 The case may not change the trajectory of Intel’s product roadmap, but it does underline how important transparency is when demand can swing suddenly across the PC ecosystem. For the wider market, it also highlights the risk that any change in customer inventory or end-market conditions can quickly turn into a legal and financial issue.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

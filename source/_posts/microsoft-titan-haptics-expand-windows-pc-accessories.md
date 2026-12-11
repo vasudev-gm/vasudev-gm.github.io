@@ -17,7 +17,7 @@ Microsoft and TITAN Haptics are partnering to bring Windows 11\'s advanced tacti
 
 Windows haptics can provide tactile cues for actions such as aligning objects in PowerPoint or snapping windows into place, with creative applications also using feedback for snapping artwork or video clips to a timeline. TITAN plans to demonstrate compatible mouse technology at CES 2027 as the partners work to broaden the accessory ecosystem.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot SDK GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

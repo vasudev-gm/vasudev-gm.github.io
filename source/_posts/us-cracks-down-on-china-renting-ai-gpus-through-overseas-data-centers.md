@@ -19,7 +19,7 @@ Cloud and colocation arrangements can make it difficult for regulators to determ
 
 The move increases compliance risk for cloud providers and data-center operators that sell advanced compute globally. It could also encourage companies to improve customer verification and workload documentation, while pushing some AI development toward jurisdictions and service models that remain within existing rules.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

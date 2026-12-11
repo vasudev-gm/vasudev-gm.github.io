@@ -19,7 +19,7 @@ That emphasis matters because preservation is increasingly tied to how players a
 
 The broader message for the industry is that preservation is becoming part of the product conversation, not just a nostalgia issue. As digital libraries grow and hardware cycles shorten, long-term access and support are becoming strategic advantages in their own right.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

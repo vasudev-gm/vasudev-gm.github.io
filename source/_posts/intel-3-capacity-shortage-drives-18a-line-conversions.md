@@ -17,7 +17,7 @@ Intel says demand for its Intel 3 process has become a manufacturing bottleneck,
 
 Intel 3 is used for compute tiles in Xeon 6 server processors and also underpins other products and foundry offerings. Intel expects the node to remain important even as it advances 18A and future processes, with demand coming from both its own roadmaps and external foundry customers.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot SDK GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

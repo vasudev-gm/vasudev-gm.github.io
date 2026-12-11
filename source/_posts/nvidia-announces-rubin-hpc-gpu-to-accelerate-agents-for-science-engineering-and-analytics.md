@@ -19,7 +19,7 @@ The broader significance is that Rubin is not just a graphics story—it fits a 
 
 The expected impact is strongest where data pipelines, modeling complexity, and simulation throughput need to be handled together. In short, Rubin reflects the shift from general-purpose AI acceleration toward domain-specific, large-scale compute that can serve research and engineering teams at the same time.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

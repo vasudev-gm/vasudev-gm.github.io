@@ -17,7 +17,7 @@ Prices for 512 Gb TLC NAND flash wafers have reportedly fallen by as much as 20%
 
 The drop follows a period of elevated memory costs and may reflect a change in supply-demand balance for NAND. How far the decline spreads to other capacities, NAND types, and retail storage products will depend on purchasing contracts and whether the price pressure persists.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot SDK GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

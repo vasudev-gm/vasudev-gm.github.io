@@ -19,7 +19,7 @@ The headline comparisons cover the kind of synthetic and application tests that 
 
 The more meaningful measure will be how the D270 performs across a complete data-center workload suite, including inference, developer tooling, sustained power limits, and compatibility. If third-party results confirm the claims, Intel could gain more leverage in professional GPU and AI accelerator discussions.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

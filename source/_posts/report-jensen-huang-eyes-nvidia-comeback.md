@@ -19,7 +19,7 @@ The idea is that the company’s next chapter is less about headline GPU launche
 
 For the industry, the report underscores a key reality: Nvidia is no longer judged only on GPU performance. Its long-term position depends on how effectively it turns AI momentum into sustained platform leadership across hardware, software, and enterprise adoption.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

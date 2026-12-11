@@ -19,7 +19,7 @@ QLC stores more bits per flash cell, making it attractive for larger storage poo
 
 The focus on AI PCs and industrial systems suggests the drives are intended to handle model files, datasets, and general system storage rather than constant write-heavy transaction workloads. Buyers should compare endurance ratings and sustained-write behavior before choosing QLC for a demanding application.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

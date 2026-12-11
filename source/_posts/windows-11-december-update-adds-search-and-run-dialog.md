@@ -17,7 +17,7 @@ Microsoft\'s December update for Windows 11 brings the redesigned Search experie
 
 File Explorer searches from This PC now use the indexer, while Windows Hello can briefly brighten the display to help facial recognition in dark rooms. The update also fixes a Copilot-key behavior issue and a boot-loop problem linked to an older disc-burning driver; the redesigned Search is English-only for now.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot SDK GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -19,7 +19,7 @@ Capacity awareness is especially valuable when a processor combines cores with u
 
 The update could improve responsiveness and throughput on mixed-core AMD systems, but the real benefit will depend on how broadly the kernel supports Zen 6-specific topology and how accurately the scheduler measures each core type. It also highlights the growing importance of tight cooperation between CPU vendors and operating-system developers.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

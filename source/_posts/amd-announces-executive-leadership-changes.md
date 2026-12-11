@@ -17,7 +17,7 @@ AMD announced a round of executive appointments to support its next growth phase
 
 AMD also said Forrest Norrod plans to retire in September 2027, with McNamara assuming operational leadership in January before Norrod moves into an advisory role. David Wang, who has helped guide Radeon and Instinct development, plans to retire in March 2027 after more than two decades at the company.
 
-**Written using GitHub Copilot SDK (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot SDK GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

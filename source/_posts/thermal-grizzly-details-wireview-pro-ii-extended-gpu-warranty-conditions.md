@@ -19,7 +19,7 @@ The practical focus is on how the product interacts with GPU warranties and what
 
 For enthusiasts, the bigger takeaway is that warranty language matters just as much as raw cooling performance. A product can look compelling on paper, but support coverage becomes much more valuable when the terms are clearly explained up front.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -19,7 +19,7 @@ The change affects reviews of memory-management patches and Rust code in that pa
 
 The episode highlights a practical problem for open-source projects: faster code generation does not automatically create more review capacity. Maintainers still need to assess correctness, fit, and long-term maintenance costs, and an influx of low-context patches can consume time even when individual submissions are not harmful.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -18,7 +18,7 @@ Silicon Motion has joined NVIDIA\'s MGX AI factory ecosystem, bringing its stora
 
 Boot drives support system startup and operation, distinct from the high-bandwidth memory and accelerators used to run AI workloads. Silicon Motion\'s move positions its enterprise storage products alongside the components and systems being built around NVIDIA MGX.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

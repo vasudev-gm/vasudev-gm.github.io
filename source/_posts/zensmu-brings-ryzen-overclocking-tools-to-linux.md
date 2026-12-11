@@ -17,7 +17,7 @@ ZenSMU has launched as a Linux utility for monitoring and tuning AMD Ryzen proce
 
 Reported capabilities include CPU monitoring, undervolting, and Precision Boost Overdrive adjustments. ZenSMU fills a gap for enthusiasts who want Ryzen tuning tools on Linux, where AMD\'s familiar Windows software is not available; as with any processor tuning, results and supported controls depend on the hardware and system configuration.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

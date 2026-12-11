@@ -19,7 +19,7 @@ Joint public statements of this kind are uncommon because the two departments no
 
 NVIDIA and the wider semiconductor industry will watch closely for further details, including whether the investigation changes licensing expectations or the way companies structure sales and partnerships. The immediate update confirms the government\'s interest, but the outcome and legal scope remain matters for later proceedings.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -19,7 +19,7 @@ World Labs is expected to add capabilities that complement AMD’s existing data
 
 For AMD, the transaction is part of a bigger push to make its compute stack more competitive in a market still dominated by the biggest AI infrastructure players. The more important question is not just whether the deal closes, but how quickly those new capabilities translate into customer traction and product differentiation.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

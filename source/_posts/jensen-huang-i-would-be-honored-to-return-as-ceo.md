@@ -19,7 +19,7 @@ The wording has been interpreted cautiously because it was tied to a broader dis
 
 For investors and employees, Huang\'s continued public commitment matters because the company is operating in a fast-moving AI market where product, policy, and platform decisions remain highly concentrated around his leadership. The key question is succession planning and how the company can preserve Nvidia\'s culture and execution beyond any one executive.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

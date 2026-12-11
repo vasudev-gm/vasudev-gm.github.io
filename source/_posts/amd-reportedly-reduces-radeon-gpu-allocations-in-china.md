@@ -19,7 +19,7 @@ The report also describes rising Radeon prices in China, linking the increases t
 
 If the forecast is accurate, buyers in China may face limited choice and continued price pressure through the end of the year. The report offers another indication that gaming GPU supply is competing with broader demand for memory and silicon, but the scale and duration of the constraint remain uncertain.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

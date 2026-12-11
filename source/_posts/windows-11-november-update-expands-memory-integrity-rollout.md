@@ -19,7 +19,7 @@ The rollout comes through update KB5132061 and applies to Windows 11 versions 25
 
 Memory Integrity adds a security layer against untrusted drivers, but virtualization-based protections can affect performance on some systems. Users who notice a change after installing the update can review the setting under Windows Security, Device security, and Core isolation details, while keeping in mind that disabling it reduces protection.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

@@ -17,7 +17,7 @@ Apple has unveiled a new collection of five (RED) products, marking 20 years of 
 
 The announcement brings back Apple\'s red-product initiative after several years without a new collection. The company is presenting the launch as part of its broader anniversary campaign, rather than as a new hardware-generation announcement.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

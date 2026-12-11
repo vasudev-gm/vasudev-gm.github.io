@@ -18,7 +18,7 @@ Leaked benchmark results have surfaced for AMD\'s Radeon 960M and Radeon 940M in
 
 Medusa Point is associated with AMD\'s next-generation mobile processor plans, making these listings an early look at graphics hardware intended for future laptops. Leaked benchmark runs can reflect engineering systems and vary with clocks, memory configuration, and software, so they are not a reliable measure of final product performance.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

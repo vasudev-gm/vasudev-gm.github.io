@@ -20,7 +20,7 @@ The case centers on a long-running argument that major memory suppliers used sha
 
 For buyers and investors, the decision matters because it preserves the possibility of a broader accounting of how DRAM pricing behaved across the last decade. The industry will be watching whether the case develops into a bigger challenge to the way volatile memory markets are controlled and reported.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

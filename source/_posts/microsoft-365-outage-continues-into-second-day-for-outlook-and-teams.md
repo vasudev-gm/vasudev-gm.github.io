@@ -19,7 +19,7 @@ Microsoft has said some servers became unexpectedly unavailable and is still mon
 
 The disruption shows how a failure in a shared cloud backend can ripple across email, collaboration, and connected AI tools. Microsoft says a fuller incident report will follow after mitigation is complete, so affected organizations may have to wait for both stable service and a clearer account of what happened.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 

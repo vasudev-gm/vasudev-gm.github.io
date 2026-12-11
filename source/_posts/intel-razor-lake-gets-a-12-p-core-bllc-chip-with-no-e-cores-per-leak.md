@@ -19,7 +19,7 @@ The underlying idea appears to be a more homogeneous CPU profile that prioritize
 
 If the leak proves accurate, it would also signal that Intel is still exploring different core mixes to balance laptop and desktop performance in a difficult market. The bigger question is whether this is a niche high-end product or a preview of how the company wants to position part of the next generation.
 
-**Written using GitHub Copilot (model not disclosed) in agentic mode instructed to follow current codebase style and conventions for writing articles.**
+**Written using GitHub Copilot GPT-6-Luna in agentic mode instructed to follow current codebase style and conventions for writing articles.**
 
 ### Source(s)
 
