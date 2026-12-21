@@ -9,7 +9,7 @@ try {
 }
 
 const projectId = process.env.MSFT_CLARITY || '';
-const outDir = path.join(__dirname, '..', 'source', 'js');
+const outDir = path.join(__dirname, '..', 'static', 'js');
 const outFile = path.join(outDir, 'clarity-config.js');
 
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });

@@ -1,0 +1,60 @@
+{{ if .IsHome }}
+  {{ with .Site.Params.googleSiteVerification }}
+    <meta name="google-site-verification" content="{{ . }}">
+  {{ end }}
+  {{ with .Site.Params.bingSiteVerification }}
+    <meta name="msvalidate.01" content="{{ . }}">
+  {{ end }}
+  {{ with .Site.Params.yandexSiteVerification }}
+    <meta name="yandex-verification" content="{{ . }}">
+  {{ end }}
+  {{ with .Site.Params.baiduSiteVerification }}
+    <meta name="baidu-site-verification" content="{{ . }}">
+  {{ end }}
+{{ end }}
+
+<link rel="stylesheet" href="{{ "css/custom_style.css" | relURL }}">
+<script src="{{ "js/clarity-config.js" | relURL }}" defer></script>
+<script src="{{ "js/clarity-init.js" | relURL }}" defer></script>
+<script src="{{ "js/site-custom.js" | relURL }}" defer></script>
+
+{{- $baseURL := .Site.BaseURL -}}
+{{- $aboutURL := "/about/" | absURL -}}
+{{- $logoURL := "/favicon.ico" | absURL -}}
+{{- $author := dict
+  "@type" "Person"
+  "@id" (printf "%s#vasudev-menon" $aboutURL)
+  "name" .Site.Params.author
+  "url" $aboutURL
+  "sameAs" (slice "https://www.youtube.com/channel/UCpCSkED9eOAQCVFEORQ_qJQ" "https://github.com/vasudev-gm/")
+-}}
+{{- $publisher := dict
+  "@type" "Organization"
+  "name" .Site.Title
+  "alternateName" "Your Daily Tech Dose"
+  "url" $baseURL
+  "sameAs" (slice "https://www.youtube.com/channel/UCpCSkED9eOAQCVFEORQ_qJQ")
+  "logo" (dict "@type" "ImageObject" "url" $logoURL)
+-}}
+{{- $blog := dict
+  "@context" "https://schema.org"
+  "@type" "Blog"
+  "name" .Site.Title
+  "alternateName" "Your Daily Tech Dose"
+  "description" .Site.Params.description
+  "url" $baseURL
+  "author" $author
+  "publisher" $publisher
+-}}
+<script type="application/ld+json">{{ $blog | jsonify | safeJS }}</script>
+
+{{ if eq .RelPermalink "/about/" }}
+  {{- $profile := dict
+    "@context" "https://schema.org"
+    "@type" "ProfilePage"
+    "url" $aboutURL
+    "name" "About Vasudev Menon | Vasudev Tech Blog"
+    "mainEntity" $author
+  -}}
+  <script type="application/ld+json">{{ $profile | jsonify | safeJS }}</script>
+{{ end }}

@@ -1,0 +1,113 @@
+baseURL = 'https://vasudev-gm.github.io/'
+defaultContentLanguage = 'en'
+locale = 'en-US'
+title = 'Vasudev Tech Blog'
+theme = 'mana'
+timeZone = 'Asia/Kolkata'
+
+[pagination]
+  pagerSize = 10
+
+[permalinks]
+  posts = '/:year/:month/:day/:contentbasename/'
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.parser.attribute]
+  block = true
+  title = true
+
+[markup.tableOfContents]
+  startLevel = 1
+  endLevel = 6
+  ordered = false
+
+[markup.highlight]
+  codeFences = true
+  guessSyntax = true
+  noClasses = false
+  style = 'catppuccin-macchiato'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[sitemap]
+  changefreq = 'daily'
+  priority = 0.8
+  filename = 'sitemap.xml'
+
+[params]
+  author = 'Vasudev Menon'
+  description = 'Vasudev Tech Blog delivers technology news and analysis covering CPUs, GPUs, AI, Windows, Linux, Android, and emerging technologies.'
+  heroTitleLine1 = 'Vasudev Tech Blog'
+  heroTitleLine2 = 'Your Daily Tech Dose'
+  footerText = 'Technology news and analysis by Vasudev Menon'
+  enableIntegrity = false
+  relatedPostsCount = 3
+
+[params.avatar]
+  url = '/favicon.ico'
+
+[params.avatar.home]
+  url = '/favicon.ico'
+
+[params.avatar.about]
+  url = '/favicon.ico'
+
+[params.favicons]
+  ico = '/favicon.ico'
+
+[params.copyright]
+  startYear = 2024
+  owner = 'Vasudev Menon'
+
+[params.social]
+  github = 'https://github.com/vasudev-gm'
+
+[params.codeHighlight]
+  darkTheme = 'catppuccin-macchiato'
+  lightTheme = 'catppuccin-frappe'
+
+[params.admonitions]
+  alertStyle = '/favicon'
+
+[[menus.main]]
+  name = 'Home'
+  pageRef = '/'
+  weight = 10
+
+[[menus.main]]
+  name = 'Posts'
+  pageRef = '/posts'
+  weight = 20
+
+[[menus.main]]
+  name = 'Archives'
+  pageRef = '/archives'
+  weight = 30
+
+[[menus.main]]
+  name = 'Tags'
+  pageRef = '/tags'
+  weight = 40
+
+[[menus.main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 50
+
+[[menus.main]]
+  name = 'Schedule Meeting'
+  pageRef = '/schedule'
+  weight = 60
+
+[[menus.main]]
+  name = 'YouTube'
+  url = 'https://www.youtube.com/channel/UCpCSkED9eOAQCVFEORQ_qJQ'
+  weight = 70
+
+[[menus.main]]
+  name = 'Sitemap'
+  url = '/sitemap.xml'
+  weight = 80
