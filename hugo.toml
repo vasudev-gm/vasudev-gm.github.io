@@ -5,6 +5,14 @@ title = 'Vasudev Tech Blog'
 theme = 'mana'
 timeZone = 'Asia/Kolkata'
 
+[module]
+  [[module.mounts]]
+    source = 'favicon.ico'
+    target = 'static/favicon.ico'
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+
 [pagination]
   pagerSize = 10
 
@@ -50,7 +58,7 @@ timeZone = 'Asia/Kolkata'
   url = '/favicon.ico'
 
 [params.avatar.home]
-  url = '/favicon.ico'
+  url = '/img/yt_banner.png'
 
 [params.avatar.about]
   url = '/favicon.ico'
@@ -82,10 +90,10 @@ timeZone = 'Asia/Kolkata'
   pageRef = '/posts'
   weight = 20
 
-[[menus.main]]
-  name = 'Archives'
-  pageRef = '/archives'
-  weight = 30
+# [[menus.main]]
+#   name = 'Archives'
+#   pageRef = '/archives'
+#   weight = 30
 
 [[menus.main]]
   name = 'Tags'
