@@ -58,7 +58,7 @@ timeZone = 'Asia/Kolkata'
   url = '/favicon.ico'
 
 [params.avatar.home]
-  url = '/img/yt_banner.png'
+  url = '/img/yt_banner_hugo.png'
 
 [params.avatar.about]
   url = '/favicon.ico'
