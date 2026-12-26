@@ -15,19 +15,19 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         # If your repository depends on submodule, please see: https://github.com/actions/checkout
         submodules: recursive
     - name: Use Node.js 24
-      uses: actions/setup-node@v4
+      uses: actions/setup-node@v7
       with:
         # Examples: 24, 22, 20, 18.19, >=16.20.2, lts/Iron, lts/Hydrogen, *, latest, current, node
         # Ref: https://github.com/actions/setup-node#supported-version-syntax
         node-version: '24'
     - name: Cache npm dependencies
-      uses: actions/setup-node@v4
+      uses: actions/setup-node@v7
       with:
         node-version: '24'
         cache: npm
@@ -48,7 +48,7 @@ jobs:
       env:
         MSFT_CLARITY: ${{ secrets.MSFT_CLARITY }}
     - name: Upload Pages artifact
-      uses: actions/upload-pages-artifact@v3
+      uses: actions/upload-pages-artifact@v5
       with:
         path: ./public
   deploy:
@@ -63,4 +63,4 @@ jobs:
     steps:
     - name: Deploy to GitHub Pages
       id: deployment
-      uses: actions/deploy-pages@v4
+      uses: actions/deploy-pages@v5

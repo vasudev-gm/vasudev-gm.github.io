@@ -225,3 +225,6 @@ source/js/clarity-config.js
 ## Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
 .grunt
 node_modules
+
+# Exclude Mana Theme from hugo migration
+themes/mana
