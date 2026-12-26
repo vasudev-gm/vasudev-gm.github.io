@@ -20,4 +20,4 @@ jobs:
       with:
         node-version: '24'
     - name: Validate Hugo posts
-      run: node scripts/validate-posts.js --hugo
+      run: node scripts/validate-posts.js

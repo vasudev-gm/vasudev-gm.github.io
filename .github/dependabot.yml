@@ -1,19 +1,33 @@
 version: 2
 updates:
-- package-ecosystem: npm
+- package-ecosystem: github-actions
   directory: "/"
+  target-branch: "feat/migrate_hugo"
   schedule:
     interval: daily
   open-pull-requests-limit: 10
-  target-branch: "main"
   labels:
   - "dependencies"
-  - "npm"
+  - "github-actions"
   assignees:
   - "vasudev-gm"
-  versioning-strategy: auto
-  allow:
-  - dependency-type: "direct"
+  commit-message:
+    prefix: "deps"
+    include: "scope"
+  pull-request-branch-name:
+    separator: "-"
+
+- package-ecosystem: gitsubmodule
+  directory: "/"
+  target-branch: "feat/migrate_hugo"
+  schedule:
+    interval: daily
+  open-pull-requests-limit: 10
+  labels:
+  - "dependencies"
+  - "gitsubmodule"
+  assignees:
+  - "vasudev-gm"
   commit-message:
     prefix: "deps"
     include: "scope"

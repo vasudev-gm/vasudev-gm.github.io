@@ -1,60 +1,20 @@
 {
-  "name": "hexo-site",
+  "name": "vasudev-tech-blog",
   "version": "0.0.0",
-  "description": "My Hexo Blog Project",
-  "main": "index.js",
+  "description": "Vasudev Tech Blog built with Hugo",
   "author": {
     "name": "Vasudev"
   },
   "private": true,
   "packageManager": "npm",
   "scripts": {
-    "prebuild": "node scripts/generate-clarity-config.js",
     "validate-posts": "node scripts/validate-posts.js",
     "report-posts": "node scripts/generate-remediation-report.js",
     "install-githook": "node scripts/install-githook.js",
-    "build": "hexo generate",
-    "clean": "hexo clean",
-    "deploy": "hexo deploy",
-    "server": "hexo server",
-    "test": "mocha test/**/*.test.js --timeout 30000"
-  },
-  "hexo": {
-    "version": "8.1.2"
-  },
-  "dependencies": {
-    "glob": "^15.0.10",
-    "hexo": "^8.1.2",
-    "hexo-generator-archive": "^2.0.0",
-    "hexo-generator-category": "^2.0.0",
-    "hexo-generator-feed": "^4.0.0",
-    "hexo-generator-index": "^4.0.0",
-    "hexo-generator-sitemap": "^3.0.1",
-    "hexo-generator-tag": "^2.0.0",
-    "hexo-renderer-ejs": "^2.0.0",
-    "hexo-renderer-marked": "^7.0.1",
-    "hexo-renderer-stylus": "^3.0.1",
-    "hexo-server": "^3.0.0",
-    "hexo-theme-next": "^8.29.1"
-  },
-  "devDependencies": {
-    "dotenv": "^18.0.10",
-    "mocha": "^12.0.3"
-  },
-  "overrides": {
-    "stylus": "*",
-    "minimatch": "*",
-    "diff": ">=9.0.0",
-    "serialize-javascript": ">=7.0.5",
-    "mocha": {
-      "glob": "$glob",
-      "minimatch": "11.0.22"
-    },
-    "htmlparser2": {
-      "domutils": "4.1.2"
-    },
-    "jsdom": {
-      "parse5": "8.1.1"
-    }
+    "build": "hugo --environment production --minify --cleanDestinationDir",
+    "clean": "node -e \"require('node:fs').rmSync('public', {recursive:true, force:true})\"",
+    "deploy": "git push origin refs/heads/feat/migrate_hugo:refs/heads/feat/migrate_hugo",
+    "server": "hugo server",
+    "test": "npm run validate-posts && npm run build && node --test test/hugo.test.js"
   }
 }

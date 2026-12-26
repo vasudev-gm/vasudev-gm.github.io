@@ -2,18 +2,18 @@
 
 ## Project Overview
 
-This repository contains a tech blog built with Hexo, a static site generator, using the NexT theme. The blog focuses on technology news and analysis covering AMD, Apple, Intel, NVIDIA, and emerging technologies, with in-depth coverage of CPUs, GPUs, AI developments, and industry trends.
+This repository contains a tech blog built with Hugo, a static site generator, using the Mana theme. The blog focuses on technology news and analysis covering AMD, Apple, Intel, NVIDIA, and emerging technologies, with in-depth coverage of CPUs, GPUs, AI developments, and industry trends.
 
 ## Architecture and Structure
 
-- **Hexo Framework**: Static site generator that converts Markdown to HTML
-- **NexT Theme**: Provides the UI components and styling
+- **Hugo Framework**: Static site generator that converts Markdown to HTML
+- **Mana Theme**: Provides the UI components and styling
 - **GitHub Pages**: Hosts the published site at vasudev-gm.github.io
 
 Key directories:
 
-- `source/_posts/`: Contains all blog post content as Markdown files
-- `themes/`: Contains the NexT theme customizations
+- `content/posts/`: Contains all blog post content as Markdown files
+- `themes/mana/` contains the theme submodule. Keep overrides in `layouts/`.
 - `public/`: Generated static site (not to be edited directly)
 - `.github/workflows/`: CI/CD pipelines for deployment and image optimization
 
@@ -22,18 +22,19 @@ Key directories:
 ### Setup and Local Development
 
 ```bash
-# Install dependencies
-```instructions
+git submodule update --init --recursive
+npm run server
+```
 
 # Copilot Agent Guide — "Your Daily Tech Dose"
 
 This file defines conventions and rules for agents and contributors. Keep instructions concise, actionable, and machine-readable.
 
 ## Agent Contract
-- **Inputs:** User request (title, sources, or edits), target file(s) (usually in `source/_posts/`), and optional metadata (date, description, tags).
+- **Inputs:** User request (title, sources, or edits), target file(s) (usually in `content/posts/`), and optional metadata (date, description, tags).
 - **Outputs:** Markdown post(s) or code edits that follow all conventions; run quick validation (build/lint/tests) if possible.
 - **Success:**
-	- File saved in `source/_posts/` as a slug (no date prefix)
+	- File saved in `content/posts/` as a slug (no date prefix)
 	- Valid front-matter: `title`, `date` (YYYY-MM-DD HH:MM:SS, current local time), `description` (≤160 chars), `tags`
 		- Valid YAML quoting: never use `\'` inside double-quoted `title` or `description` values; use a plain apostrophe or YAML-safe single-quoted/block scalar syntax
 		- Escape apostrophes in post body only when required by the repository validator (use `\'`)
@@ -43,14 +44,12 @@ This file defines conventions and rules for agents and contributors. Keep instru
 
 
 ## Key Files
-- `package.json`: scripts (run `npm install` before scripts)
-- `scripts/generate-clarity-config.js`: prebuild step (run before `hexo generate`)
-- `source/_posts/`: all posts live here
+- `package.json` provides local Hugo and validation commands.
+- `content/posts/`: all posts live here
 - `.github/workflows/pages.yml`: CI/deploy logic
 
 ### Dependency Installation
-- Use `npm ci` with the committed `package-lock.json` for local and CI installs.
-- Do not use `vlt install`; VLT can fail while resolving npm alias packages such as `strip-ansi-cjs`.
+- Use Hugo Extended 0.173.0 and Node.js 24. No npm packages are required.
 
 
 ## Post Conventions (strict)
@@ -93,15 +92,14 @@ This file defines conventions and rules for agents and contributors. Keep instru
 
 
 ## Quality Gates (before commit)
-1. Build: run `npm run build` (or `node scripts/generate-clarity-config.js && npx hexo generate`); confirm no `YAMLException` or other build errors
-2. Test: run `npm test` (Mocha); add minimal test if code changes
+2. Test: run `npm test` (Node test runner); add minimal test if code changes
 3. Lint/Markdown: check structure, apostrophes, tag format
 
 ### Quick Agent Checks
 - Fix unescaped apostrophes in post body without introducing invalid YAML escapes
-- Run Hexo parsing/build checks; `npm run validate-posts` alone does not catch all YAML errors
+- Run Hugo parsing/build checks; `npm run validate-posts` alone does not catch all YAML errors
 - Ensure description ≤160 chars
-- Filename is slug-only, in `source/_posts/`
+- Filename is slug-only, in `content/posts/`
 - TechPowerUp source label is `[TPU][def]`
 
 
@@ -138,7 +136,7 @@ This file defines conventions and rules for agents and contributors. Keep instru
 
 
 ## Example Agent Checklist (for posts)
-1. Create `source/_posts/<slug>.md` with correct front-matter
+1. Create `content/posts/<slug>.md` with correct front-matter
 2. Add `### Quick Report` and a standalone `<!-- more -->` line after first paragraph
 3. Escape apostrophes and normalize tags
 4. Add an optional AI credit line before `### Source(s)` when AI assistance was used
@@ -196,8 +194,5 @@ RDNA 4 is based on TSMC 4nm node with naming scheme similar to NVIDIA\'s 5070 se
 ## Reference files
 
 - `package.json` — scripts and dependency list
-- `scripts/generate-clarity-config.js` — prebuild script run before `hexo generate`
-- `source/_posts/` — where new posts belong
+- `content/posts/` — where new posts belong
 - `.github/workflows/pages.yml` — deploy and build behavior
-
-```

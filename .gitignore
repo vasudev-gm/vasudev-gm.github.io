@@ -1,11 +1,8 @@
 .DS_Store
 Thumbs.db
-db.json
 *.log
 node_modules/
 public/
-.deploy*/
-_multiconfig.yml
 
 *~
 
@@ -199,9 +196,6 @@ dist
 # Serverless directories
 .serverless/
 
-# Don't commit generated Clarity configs that contain the project ID.
-source/js/clarity-config.js
-static/js/clarity-config.js
 .hugo_build.lock
 /resources/_gen/
 
