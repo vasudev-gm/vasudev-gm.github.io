@@ -45,6 +45,16 @@
     "stylus": "*",
     "minimatch": "*",
     "diff": ">=9.0.0",
-    "serialize-javascript": ">=7.0.5"
+    "serialize-javascript": ">=7.0.5",
+    "mocha": {
+      "glob": "$glob",
+      "minimatch": "11.0.22"
+    },
+    "htmlparser2": {
+      "domutils": "4.1.2"
+    },
+    "jsdom": {
+      "parse5": "8.1.1"
+    }
   }
 }
