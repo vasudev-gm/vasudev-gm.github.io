@@ -14,8 +14,14 @@
 {{ end }}
 
 <link rel="stylesheet" href="{{ "css/custom_style.css" | relURL }}">
-<script src="{{ "js/clarity-config.js" | relURL }}" defer></script>
-<script src="{{ "js/clarity-init.js" | relURL }}" defer></script>
+{{ with os.Getenv "HUGO_MSFT_CLARITY" }}
+<script>
+  window.clarity = window.clarity || function () {
+    (window.clarity.q = window.clarity.q || []).push(arguments);
+  };
+</script>
+<script async src="https://www.clarity.ms/tag/{{ . }}"></script>
+{{ end }}
 <script src="{{ "js/site-custom.js" | relURL }}" defer></script>
 
 {{- $baseURL := .Site.BaseURL -}}

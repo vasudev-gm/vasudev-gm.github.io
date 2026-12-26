@@ -12,6 +12,7 @@ timeZone = 'Asia/Kolkata'
   [[module.mounts]]
     source = 'static'
     target = 'static'
+    files = ['! js/clarity-config.js', '! js/clarity-init.js']
 
 [pagination]
   pagerSize = 10

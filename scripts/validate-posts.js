@@ -2,7 +2,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const POSTS_DIR = path.join(__dirname, '..', 'source', '_posts');
+const POSTS_DIR = process.argv.includes('--hugo')
+  ? path.join(__dirname, '..', 'content', 'posts')
+  : path.join(__dirname, '..', 'source', '_posts');
 const CACHE_DIR = path.join(__dirname, '..', '.cache');
 const CACHE_FILE = path.join(CACHE_DIR, 'post-validation-cache.json');
 const crypto = require('crypto');
