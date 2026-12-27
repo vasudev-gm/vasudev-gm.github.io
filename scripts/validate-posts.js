@@ -2,7 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const POSTS_DIR = path.join(__dirname, '..', 'source', '_posts');
+const POSTS_DIR = path.join(__dirname, '..', 'content', 'posts');
 const CACHE_DIR = path.join(__dirname, '..', '.cache');
 const CACHE_FILE = path.join(CACHE_DIR, 'post-validation-cache.json');
 const crypto = require('crypto');
@@ -48,7 +48,7 @@ function isSlugFilename(filename) {
 }
 
 function hasQuickReport(content) {
-  return /### Quick Report/.test(content) && /<!-- more -->/.test(content);
+  return /### Quick Report/.test(content) && /<!--\s*more\s*-->/.test(content);
 }
 
 function hasCreditLine(content) {
@@ -164,8 +164,8 @@ function validateFile(filepath) {
   // Quick Report requirement: treat as warning for older posts, error for recent posts
   if (!hasQuickReport(content)) {
     const postDateForQuick = (fm && fm.date) ? new Date(fm.date) : fileDate;
-    if (postDateForQuick && postDateForQuick < cutoff) warnings.push('Missing "### Quick Report" section or missing <!-- more --> after first paragraph (older post — optional).');
-    else errors.push('Missing "### Quick Report" section or missing <!-- more --> after first paragraph.');
+    if (postDateForQuick && postDateForQuick < cutoff) warnings.push('Missing "### Quick Report" section or missing <!--more--> after first paragraph (older post — optional).');
+    else errors.push('Missing "### Quick Report" section or missing <!--more--> after first paragraph.');
   }
   // AI credit line is optional; flag as WARNING only when absent.
   if (!hasCreditLine(content)) warnings.push('Missing Copilot credit line before Sources (optional if authored without Copilot).');
@@ -204,18 +204,14 @@ function saveCache(cache) {
   }
 }
 
-function findMarkdownFiles(dir) {
-  if (!fs.existsSync(dir)) return [];
-  const all = fs.readdirSync(dir);
-  return all.filter(f => f.endsWith('.md')).map(f => path.join(dir, f));
+function findPosts() {
+  const files = fs.readdirSync(POSTS_DIR).filter(name => name.endsWith('.md') && name !== '_index.md');
+  if (!files.length) throw new Error('No Hugo posts found in ' + POSTS_DIR);
+  return files.map(name => path.join(POSTS_DIR, name));
 }
 
 function main() {
-  const files = findMarkdownFiles(POSTS_DIR);
-  if (files.length === 0) {
-    console.log('No markdown files found in', POSTS_DIR);
-    process.exit(0);
-  }
+  const files = findPosts();
   const cache = loadCache();
   const force = process.argv.includes('--force');
   let hasErrors = false;
@@ -265,6 +261,6 @@ function main() {
   console.log('All posts validated successfully.');
 }
 // Export validateFile for programmatic use and preserve CLI when run directly.
-module.exports = { validateFile };
+module.exports = { findPosts, validateFile };
 
 if (require.main === module) main();

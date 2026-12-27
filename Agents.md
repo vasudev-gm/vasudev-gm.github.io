@@ -17,9 +17,9 @@ Keep this file short to reduce prompt bloat.
 - Prefer parallel read-only checks when possible.
 - Keep final output compact: file list + validation status.
 
-## Hexo Post Execution
+## Hugo Post Execution
 
-- Write posts in `source/_posts/` with slug filenames.
+- Write posts in `content/posts/` with slug filenames.
 - Enforce front matter and `### Quick Report` format.
 - Insert `<!-- more -->` on its own line immediately after the first paragraph.
 - Keep post body to 2-3 paragraphs total.
@@ -31,8 +31,7 @@ Keep this file short to reduce prompt bloat.
 ## Validation
 
 - Run: `npm run validate-posts`.
-- Run: `npm run build` (which runs the Clarity prebuild) before handoff when Hexo or front matter changes are involved.
-- Install dependencies with `npm ci` from the committed `package-lock.json`; do not use `vlt install` because its resolver can fail on npm alias packages such as `strip-ansi-cjs`.
+- Run `npm run build` before handoff for Hugo or front matter changes.
 - YAML front matter must be valid YAML: never write backslash-apostrophe inside double-quoted title or description values; use an unescaped apostrophe or YAML-safe single-quoted/block syntax.
-- A passing post validator is not sufficient; Hexo must parse every post without YAMLException errors.
+- Confirm Hugo parses every post successfully.
 - If validation fails, fix and re-run before concluding.

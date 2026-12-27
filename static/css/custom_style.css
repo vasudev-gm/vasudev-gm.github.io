@@ -1,0 +1,29 @@
+.skip-link {
+  background: #fff;
+  color: #111;
+  left: 1rem;
+  padding: .75rem 1rem;
+  position: fixed;
+  top: -4rem;
+  z-index: 10000;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+:where(a, button, [role="button"], input, select, textarea):focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}

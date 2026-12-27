@@ -2,13 +2,10 @@ name: Pages
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 on:
   push:
     branches:
-    # - main  # default branch
     - master
 
 jobs:
@@ -17,36 +14,20 @@ jobs:
     steps:
     - uses: actions/checkout@v7
       with:
-        token: ${{ secrets.GITHUB_TOKEN }}
-        # If your repository depends on submodule, please see: https://github.com/actions/checkout
         submodules: recursive
-    - name: Use Node.js 24
-      uses: actions/setup-node@v7
+        fetch-depth: 0
+        persist-credentials: false
+    - name: Set up Hugo
+      uses: peaceiris/actions-hugo@v3
       with:
-        # Examples: 24, 22, 20, 18.19, >=16.20.2, lts/Iron, lts/Hydrogen, *, latest, current, node
-        # Ref: https://github.com/actions/setup-node#supported-version-syntax
-        node-version: '24'
-    - name: Cache npm dependencies
-      uses: actions/setup-node@v7
-      with:
-        node-version: '24'
-        cache: npm
-    - name: Install Dependencies
-      run: npm ci
+        hugo-version: '0.173.0'
+        extended: true
+    - name: Build Hugo site
       env:
-        MSFT_CLARITY: ${{ secrets.MSFT_CLARITY }}
-    - name: Require MSFT_CLARITY secret
+        HUGO_MSFT_CLARITY: ${{ secrets.MSFT_CLARITY }}
       run: |
-        if [ -z "$MSFT_CLARITY" ]; then
-          echo "MSFT_CLARITY is not set. Aborting build to avoid deploying without telemetry secret." >&2
-          exit 1
-        fi
-      env:
-        MSFT_CLARITY: ${{ secrets.MSFT_CLARITY }}
-    - name: Build
-      run: npm run build
-      env:
-        MSFT_CLARITY: ${{ secrets.MSFT_CLARITY }}
+        : "${HUGO_MSFT_CLARITY:?MSFT_CLARITY is required for deployment}"
+        hugo --environment production --minify
     - name: Upload Pages artifact
       uses: actions/upload-pages-artifact@v5
       with:
