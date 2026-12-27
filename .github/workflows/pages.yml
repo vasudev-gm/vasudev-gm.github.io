@@ -6,8 +6,8 @@ permissions:
 on:
   push:
     branches:
-    # - master
-    - feat/migrate_hugo
+    - master
+
 jobs:
   build:
     runs-on: ubuntu-latest
