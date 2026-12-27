@@ -13,7 +13,7 @@
     "install-githook": "node scripts/install-githook.js",
     "build": "hugo --environment production --minify --cleanDestinationDir",
     "clean": "node -e \"require('node:fs').rmSync('public', {recursive:true, force:true})\"",
-    "deploy": "git push origin refs/heads/feat/migrate_hugo:refs/heads/feat/migrate_hugo",
+    "deploy": "git push origin refs/heads/master:refs/heads/master",
     "server": "hugo server",
     "test": "npm run validate-posts && npm run build && node --test test/hugo.test.js"
   }

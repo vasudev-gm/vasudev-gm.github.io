@@ -1,0 +1,36 @@
+{{- $pages := where .Data.Pages "Kind" "in" (slice "home" "section" "page") -}}
+{{- $latest := time.AsTime "0001-01-01T00:00:00Z" -}}
+{{- $dates := newScratch -}}
+{{- range $pages -}}
+  {{- $modified := .Lastmod -}}
+  {{- if .File -}}
+    {{- with .GitInfo -}}
+      {{- /* The initial Hexo import did not edit the original articles. */ -}}
+      {{- $import := eq .Hash "41132c4a899b21ab1c3928917d17455dcdbdcc2b" -}}
+      {{- if or $modified.IsZero (and (not $import) (.AuthorDate.After $modified)) -}}
+        {{- $modified = .AuthorDate -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $dates.Set .RelPermalink $modified -}}
+  {{- if and (eq .Section "posts") ($modified.After $latest) -}}
+    {{- $latest = $modified -}}
+  {{- end -}}
+{{- end -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {{ range $pages }}
+    {{- if and (not .Params.noindex) (not .Sitemap.Disable) -}}
+      {{- $modified := $dates.Get .RelPermalink -}}
+      {{- if and (or .IsHome .IsSection) ($latest.After $modified) -}}
+        {{- $modified = $latest -}}
+      {{- end -}}
+      <url>
+        <loc>{{ .Permalink }}</loc>
+        {{ if not $modified.IsZero }}<lastmod>{{ $modified.Format "2006-01-02T15:04:05Z07:00" }}</lastmod>{{ end }}
+        {{ with .Sitemap.ChangeFreq }}<changefreq>{{ . }}</changefreq>{{ end }}
+        {{ if ge .Sitemap.Priority 0.0 }}<priority>{{ .Sitemap.Priority }}</priority>{{ end }}
+      </url>
+    {{- end }}
+  {{ end }}
+</urlset>

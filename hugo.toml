@@ -4,6 +4,11 @@ locale = 'en-US'
 title = 'Vasudev Tech Blog'
 theme = 'mana'
 timeZone = 'Asia/Kolkata'
+enableGitInfo = true
+
+# Keep page dates independent of the bulk import. The sitemap applies Git edits.
+[frontmatter]
+  lastmod = ['lastmod', 'modified', 'date', 'publishDate']
 
 [module]
   [[module.mounts]]

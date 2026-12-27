@@ -34,7 +34,7 @@ hook with `npm run install-githook`.
 - `npm run build` generates a minified production site in `public/`.
 - `npm run clean` removes the generated `public/` directory.
 - `npm test` validates posts, builds the site and checks the generated pages and assets.
-- `npm run deploy` pushes committed changes on the local `feat/migrate_hugo` branch
+- `npm run deploy` pushes committed changes on the local `master` branch
   to the same branch on `origin`, triggering GitHub Pages when the branch changes.
 
 Pages maps the `MSFT_CLARITY` secret to `HUGO_MSFT_CLARITY`. Local builds omit
